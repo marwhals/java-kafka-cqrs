@@ -43,3 +43,17 @@ It also contains the information required to undertake action based on that inte
 
 - An aggregate is an entity or group of entities that is always kept in a consistent state. The Aggregate Root is the entity within the aggregate that is responsible for maintaining this consistent state.
 - This makes the aggregate the primary building block for implementing a command model in any CQRS based application.
+
+---
+
+## Event Store
+
+### What is an Event Store?
+
+- An event store is a database that is used to store data as a sequence of immutable events over time.
+- An event store is a key enabled of event sourcing and the following are key considerations when designing an event store
+  - An Event Store must be an *append only store*, no update or delete operations should be allowed
+  - Each event that is saved should represent the *version of state of an aggregate* at any given point in time.
+  - Events should be *stored in chronological order*, and new events should be appended to the previous event
+  - The state of the aggregate should be *recreatable by replaying the event store*
+  - The event store should implement optimistic concurrency control.
