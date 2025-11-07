@@ -64,3 +64,16 @@ It also contains the information required to undertake action based on that inte
 
 [//]: # (TODO Add diagram)
 
+---
+
+## Event producer
+
+### Kafka Producer
+
+[//]: # (TODO add diagram)
+
+- Kafka Cluster - consists of brokers
+- Broker handle messages. Include 3+ to handle redundancy, load balancing and reliable failover. Usually runs in a container.
+- Zookeeper manages the cluster ***
+- Partition - topics are divided into partitions in kafka and they are replicated across brokers
+  - Topic is a queue of events.
