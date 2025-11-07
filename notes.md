@@ -77,3 +77,22 @@ It also contains the information required to undertake action based on that inte
 - Zookeeper manages the cluster ***
 - Partition - topics are divided into partitions in kafka and they are replicated across brokers
   - Topic is a queue of events.
+
+---
+
+## Domain Driven Design
+
+### Important DDD concepts
+
+- Term domain driven design originated from Eric Evans in 2003
+- An approach to structure software and model software in a way that matches the business domain
+- It places the primary focus of a software project on the core area of the business (the core domain)
+- Refers to problems as domains and aims to establish a common language to talk about these problems
+- Describes independent problem areas as "Bounded Contexts"
+
+### What is a Bounded Context
+
+- It is an independent problem area
+- Describes a logical boundary within which a particular model is defined and applicable
+- Each bounded context correlates to a microservice
+  - (e.g. Bank Account Microservice)
