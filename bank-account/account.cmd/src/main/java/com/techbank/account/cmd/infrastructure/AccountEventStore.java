@@ -2,6 +2,7 @@ package com.techbank.account.cmd.infrastructure;
 
 import com.techbank.account.cmd.domain.AccountAggregate;
 import com.techbank.account.cmd.domain.EventStoreRepository;
+import com.techbank.cqrs.core.EventProducer;
 import com.techbank.cqrs.core.events.BaseEvent;
 import com.techbank.cqrs.core.events.EventModel;
 import com.techbank.cqrs.core.exceptions.AggregateNotFoundException;
@@ -16,6 +17,11 @@ import java.util.stream.Collectors;
 
 @Service
 public class AccountEventStore implements EventStore {
+
+    @Autowired
+    private EventProducer eventProducer;
+
+
     @Autowired
     private EventStoreRepository eventStoreRepository;
 
@@ -38,8 +44,8 @@ public class AccountEventStore implements EventStore {
                     .eventData(event)
                     .build();
             var persistedEvent = eventStoreRepository.save(eventModel);
-            if (persistedEvent != null) {
-                // TODO: produce event to kafka
+            if (!persistedEvent.getId().isEmpty()) {
+                eventProducer.produce(event.getClass().getSimpleName(), event);
             }
         }
     }
