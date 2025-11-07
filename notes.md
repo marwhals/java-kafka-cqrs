@@ -57,3 +57,10 @@ It also contains the information required to undertake action based on that inte
   - Events should be *stored in chronological order*, and new events should be appended to the previous event
   - The state of the aggregate should be *recreatable by replaying the event store*
   - The event store should implement optimistic concurrency control.
+
+---
+
+## The Mediator Pattern Continued
+
+[//]: # (TODO Add diagram)
+
