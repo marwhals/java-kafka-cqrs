@@ -2,6 +2,7 @@ package com.techbank.cqrs.core.events;
 
 import lombok.Builder;
 import lombok.Data;
+import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
 import java.util.Date;
@@ -10,7 +11,7 @@ import java.util.Date;
 @Builder
 @Document(collection = "eventStore")
 public class EventModel {
-    @id
+    @Id
     private String id;
     private Date timeStamp;
     private String aggregateIdentifier;
