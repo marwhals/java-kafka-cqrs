@@ -34,3 +34,12 @@ It also contains the information required to undertake action based on that inte
 ### Command Dispatching
 
 [//]: # (TODO - add UML diagram)
+
+---
+
+## Aggregate
+
+### What is an Aggregate?
+
+- An aggregate is an entity or group of entities that is always kept in a consistent state. The Aggregate Root is the entity within the aggregate that is responsible for maintaining this consistent state.
+- This makes the aggregate the primary building block for implementing a command model in any CQRS based application.
