@@ -108,3 +108,7 @@ Use either:
 
 ---
 
+# Mediator Pattern Recap
+
+[//]: # (TODO - Make UML diagram)
+

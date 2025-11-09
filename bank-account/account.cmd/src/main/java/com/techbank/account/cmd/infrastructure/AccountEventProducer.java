@@ -1,6 +1,6 @@
 package com.techbank.account.cmd.infrastructure;
 
-import com.techbank.cqrs.core.EventProducer;
+import com.techbank.cqrs.core.producer.EventProducer;
 import com.techbank.cqrs.core.events.BaseEvent;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.kafka.core.KafkaTemplate;
