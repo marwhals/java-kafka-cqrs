@@ -6,5 +6,5 @@ import java.util.List;
 
 @FunctionalInterface
 public interface QueryHandlerMethod<T extends BaseQuery> {
-    List<BaseEntity> hand(T query);
+    List<BaseEntity> handle(T query);
 }
