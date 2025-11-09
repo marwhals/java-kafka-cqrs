@@ -96,3 +96,14 @@ It also contains the information required to undertake action based on that inte
 - Describes a logical boundary within which a particular model is defined and applicable
 - Each bounded context correlates to a microservice
   - (e.g. Bank Account Microservice)
+
+---
+
+# Testing
+
+Use either:
+- @SpringBootTest and TestRestTemplate - Starts a server
+- @AutoConfigureMockMvc - Uses mock HTTP requests
+
+---
+
