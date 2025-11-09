@@ -99,11 +99,12 @@ It also contains the information required to undertake action based on that inte
 
 ---
 
-# Testing
+# Testing and debugging
 
 Use either:
 - @SpringBootTest and TestRestTemplate - Starts a server
 - @AutoConfigureMockMvc - Uses mock HTTP requests
+- Set up application loggers
 
 ---
 
